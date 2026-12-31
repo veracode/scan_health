@@ -1,13 +1,13 @@
 module github.com/veracode/scan_health/v2
 
-go 1.23.3
+go 1.25.0
 
 require (
 	github.com/antfie/veracode-go-hmac-authentication v1.0.0
 	github.com/dustin/go-humanize v1.0.1
 	github.com/fatih/color v1.18.0
 	github.com/stretchr/testify v1.10.0
-	golang.org/x/text v0.25.0
+	golang.org/x/text v0.39.0
 	gopkg.in/ini.v1 v1.67.0
 )
 
